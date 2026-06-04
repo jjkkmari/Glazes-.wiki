@@ -35,7 +35,7 @@ During the initial process, the team established project workflows and completed
 
 ## Meeting Minutes & Decisions 
 
-## Agenda Item 1: Group NAme 
+## Agenda Item 1: Group Name 
 * **Presenter:** Jazmyne Kingi
 * **Discussion:** Explored potential branding options for Glazes as a E-Commerce site
 * **Conclusion:** Confirmation the offical group name is **Glazes**.
